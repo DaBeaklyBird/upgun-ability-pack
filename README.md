@@ -1,6 +1,6 @@
 # UpGun Ability Pack
 
-53 new abilities and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -11,7 +11,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 
 ## Play
 - Everyone in the match needs the same version. If someone doesn't have it, you only get normal cards.
-- Your abilities are on **Z C B H**. **F2** changes the keys.
+- Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
 
 ## Remove
