@@ -1,6 +1,8 @@
 # UpGun Ability Pack
 
-54 new abilities and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, a **747 map** and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+
+![The 747 above the clouds](747.png)
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -12,6 +14,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## Play
 - Everyone in the match needs the same version. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
+- 747: the host picks it in the lobby under Arenas, at the end of the list. Fight in the cabin, the hold, on the wings and on the roof, and don't fall off. If someone doesn't have this version, you play the Airsoft map instead.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
 
 ## Remove
