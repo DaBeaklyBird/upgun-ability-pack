@@ -1,8 +1,8 @@
 # UpGun Ability Pack
 
-54 new abilities, a **747 map** and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, **five new maps** and the "Swap picks" mutator for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
-![The 747 above the clouds](747.png)
+![Pirate ships, toy room, skyline and moon base](maps.png)
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -14,8 +14,15 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## Play
 - Everyone in the match needs the same version. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
-- 747: the host picks it in the lobby under Arenas, at the end of the list. Fight in the cabin, the hold, on the wings and on the roof, and don't fall off. If someone doesn't have this version, you play the Airsoft map instead.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
+
+## Maps
+The host picks them in the lobby under Arenas, at the end of the list. If someone doesn't have this version, you play the Airsoft map instead.
+- **747**: the cabin, the hold, the wings and the roof of a plane in the air. Don't fall off.
+- **Pirate ships**: two ships side by side, with gun decks, crow's nests, planks and a rope bridge between the masts.
+- **Toy room**: you are as small as a toy. Climb the bookcase, the desk and the dollhouse, or run the race track along the wall.
+- **Skyline**: three skyscrapers at night, joined by bridges and a crane: an office, a building site and a hotel with a pool and a club.
+- **Moon base**: low gravity, so you jump high and far. Domes, a rocket, a crashed UFO and caves under a deep crack.
 
 ## Remove
 Open UpGun Mods and click **Remove mods**.
