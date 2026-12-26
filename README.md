@@ -50,6 +50,7 @@ Real grass, sky, water, light and shadows on every map, day and night. Switch on
 
 On top of Ultra: ray-traced light and reflections, new models and surfaces, round shapes instead of blocky ones, steel robots, sun rays and drifting leaves. It is an extra download on the **Graphics** page of the launcher and needs a very strong graphics card.
 - **NVIDIA DLSS** (GeForce RTX cards only) is another small download there: a sharper picture, and more pictures per second if you choose quality or fast in the **F2** menu.
+- **DLSS 5** (made for GeForce RTX 50 and newer) has its own switches in the **F2** menu, one for Ultra and one for Cinematic. It makes light and materials look more real and costs some pictures per second. NVIDIA's file for it is not in this mod: it is used from War Thunder (free on Steam) if you have that installed. On RTX 20, 30 and 40 cards there is a switch to try it anyway; that is not tested.
 - Only you see the difference, just like with Ultra.
 
 ## Remove
