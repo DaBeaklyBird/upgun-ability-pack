@@ -45,7 +45,15 @@ Real grass, sky, water, light and shadows on every map, day and night. Switch on
 - It needs a good graphics card: an RTX 5060 Ti makes about 110 frames per second at 2560x1440, instead of about 330. If your game gets too slow, Ultra makes itself simpler.
 - After switching it off in the game, UpGun's own graphics options may need a restart before changes count.
 
+## Cinematic graphics
+![Ultra on the left, Cinematic on the right](cinematic.jpg)
+
+On top of Ultra: ray-traced light and reflections, new models and surfaces, round shapes instead of blocky ones, steel robots, sun rays and drifting leaves. It is an extra download on the **Graphics** page of the launcher and needs a very strong graphics card.
+- **NVIDIA DLSS** (GeForce RTX cards only) is another small download there: a sharper picture, and more pictures per second if you choose quality or fast in the **F2** menu.
+- Only you see the difference, just like with Ultra.
+
 ## Remove
 Open UpGun Mods, go to **Settings** and click **Remove the mods**.
 
 Unofficial fan mod, not made by the UpGun developers. Uses [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) 4.0.0 (MIT licence, included).
+NVIDIA, NVIDIA DLSS and GeForce RTX are trademarks of NVIDIA Corporation. The DLSS file is NVIDIA's own, unchanged, with its license next to it.
