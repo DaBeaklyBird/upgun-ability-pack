@@ -9,6 +9,8 @@
 2. Open it and press **INSTALL**. Windows may say it doesn't know the app: click **More info**, then **Run anyway**.
 3. From then on, start the game with the **UpGun Mods** icon on your desktop. It gets new versions by itself.
 
+**Still opening an old launcher from Downloads?** Press PLAY once. After that, the same file is the new launcher.
+
 Starting UpGun from Steam gives you the normal game without mods, so use that for public matches.
 
 **Launcher gone, or blocked by Windows Defender?** Since December 25, 2026 Defender guesses that the launcher of versions 4 to 6 is a virus ("Bearfoos.A!ml"). That is a false alarm. The new launcher that came with version 7 is not flagged: download it above and open it. It puts itself and the icon back, your mods and keys stay.
@@ -22,7 +24,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 - **Settings**: repair, reset your keys, start without mods, or remove everything.
 
 ## Play
-- Everyone in the match needs the same version. If someone doesn't have it, you only get normal cards.
+- Everyone in the match needs the newest version (7 and 8 also work together). If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - When you die, all your abilities are ready again.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
