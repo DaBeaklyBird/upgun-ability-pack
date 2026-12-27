@@ -18,13 +18,16 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## The launcher
 ![The launcher](launcher.jpg)
 
-- **Play with mods**, or **Play with only Ultra graphics**: the normal UpGun without any mods, just prettier.
-- **Abilities**: look at all 54 and give each one a key.
-- **Maps** and **Ultra graphics**: pictures of everything, with a line you can drag to compare.
-- **Settings**: repair, reset your keys, start without mods, or remove everything.
+- **Play**: one slider for how it looks (Normal, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
+- **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Nothing is sent anywhere, and no password is needed.
+- **Graphics**: Cinematic, DLSS, DLSS 5 and frame generation, with a line you can drag to compare. Big downloads continue where they stopped.
+- **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
+- **Settings** (the little wheel): repair, reset your keys, start without mods, or remove everything.
+
+**Joining a friend**: your friend must be in a lobby. Press **JOIN**, and UpGun starts and brings you there. If it is already open, go to its main menu.
 
 ## Play
-- Everyone in the match needs the newest version (7 and 8 also work together). If someone doesn't have it, you only get normal cards.
+- Everyone in the match needs the mod. Versions 11 and newer work together. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - When you die, all your abilities are ready again.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
@@ -40,7 +43,7 @@ The host picks them in the lobby under Arenas, at the end of the list. If someon
 ## Ultra graphics
 ![Normal on the left, Ultra on the right](ultra.jpg)
 
-Real grass, sky, water, light and shadows on every map, day and night. Switch on **Launch with Ultra graphics** in the launcher, or press **F2** in the game. If you want nothing but the look, use **Play with only Ultra graphics**.
+Real grass, sky, water, light and shadows on every map, day and night. Move the **Graphics** slider in the launcher, or press **F2** in the game. If you want nothing but the look, use **Only graphics, no mods**.
 - It only changes your own picture. Your friends don't need to use it.
 - It needs a good graphics card: an RTX 5060 Ti makes about 110 frames per second at 2560x1440, instead of about 330. If your game gets too slow, Ultra makes itself simpler.
 - After switching it off in the game, UpGun's own graphics options may need a restart before changes count.
@@ -49,12 +52,18 @@ Real grass, sky, water, light and shadows on every map, day and night. Switch on
 ![Ultra on the left, Cinematic on the right](cinematic.jpg)
 
 On top of Ultra: ray-traced light and reflections, new models and surfaces, round shapes instead of blocky ones, steel robots, sun rays and drifting leaves. It is an extra download on the **Graphics** page of the launcher and needs a very strong graphics card.
-- **NVIDIA DLSS** (GeForce RTX cards only) is another small download there: a sharper picture, and more pictures per second if you choose quality or fast in the **F2** menu.
-- **DLSS 5** (made for GeForce RTX 50 and newer) has its own switches in the **F2** menu, one for Ultra and one for Cinematic. It makes light and materials look more real and costs some pictures per second. NVIDIA's file for it is not in this mod: it is used from War Thunder (free on Steam) if you have that installed. On RTX 20, 30 and 40 cards there is a switch to try it anyway; that is not tested.
+- **NVIDIA DLSS** (GeForce RTX cards only): a sharper picture, and more pictures per second if you choose quality or fast in the **F2** menu.
+- **DLSS 5** (made for GeForce RTX 50 and newer) has one switch in the launcher and in the **F2** menu. It makes light and materials look more real and costs some pictures per second. NVIDIA's file for it is not in this mod: it is used from War Thunder (free on Steam) if you have that installed. On RTX 20, 30 and 40 cards there is a switch to try it anyway; that is not tested.
 - Only you see the difference, just like with Ultra.
+
+## Frame generation
+More pictures per second on your screen, with every look, also Normal. A small download on the **Graphics** page, then a slider there and in the **F2** menu.
+- **GeForce RTX 50**: up to 6 times as many (NVIDIA DLSS). **All other cards**: 2 times (NVIDIA on RTX 40, AMD FidelityFX on the rest). Tested on an RTX 5060 Ti only.
+- The pictures in between are worked out, so it looks smoother but the mouse does not react faster. It is best from about 60 real pictures per second.
+- It never makes more than your screen can show, and it pauses while Steam's overlay is open.
 
 ## Remove
 Open UpGun Mods, go to **Settings** and click **Remove the mods**.
 
 Unofficial fan mod, not made by the UpGun developers. Uses [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) 4.0.0 (MIT licence, included).
-NVIDIA, NVIDIA DLSS and GeForce RTX are trademarks of NVIDIA Corporation. The DLSS file is NVIDIA's own, unchanged, with its license next to it.
+NVIDIA, NVIDIA DLSS and GeForce RTX are trademarks of NVIDIA Corporation. The DLSS files are NVIDIA's own and the FidelityFX file is AMD's own, all unchanged, with their licenses next to them. Not made or approved by NVIDIA, AMD or Valve.
