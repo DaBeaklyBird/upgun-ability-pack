@@ -20,11 +20,12 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## The launcher
 ![The launcher](launcher.jpg)
 
-- **Play**: one slider for how it looks (Normal, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
+- **Play**: one slider for how it looks (Normal, Smooth, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
 - **Mods**: your own mods next to the Ability Pack, each with its own switch.
 - **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Nothing is sent anywhere, and no password is needed.
 - **Graphics**: Cinematic, DLSS, DLSS 5 and frame generation, with a line you can drag to compare. Big downloads continue where they stopped.
 - **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
+- **Stats**: how long you played, your FPS on every map, and what you use. It stays on your computer. **COPY STATS** lets you show it to somebody.
 - **Settings** (the little wheel): repair, reset your keys, start without mods, or remove everything.
 
 **Joining a friend**: your friend must be in a lobby. Press **JOIN**, and UpGun starts and brings you there. If it is already open, go to its main menu.
@@ -42,7 +43,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 - For private matches only. If a mod changes the match, everybody in it should have it.
 
 ## Play
-- Everyone in the match needs the mod in the same version. The launcher gets the newest one every time you open it, so just start UpGun again if you played while an update came out. If someone doesn't have it, you only get normal cards.
+- Everyone in the match needs the mod. Versions 18 and newer work together. The launcher gets the newest one every time you open it, so just start UpGun again if you played while an update came out. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - When you die, all your abilities are ready again.
 - Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
@@ -62,6 +63,9 @@ Real grass, sky, water, light and shadows on every map, day and night. Move the 
 - It only changes your own picture. Your friends don't need to use it.
 - It needs a good graphics card: an RTX 5060 Ti makes about 110 frames per second at 2560x1440, instead of about 330. If your game gets too slow, Ultra makes itself simpler.
 - After switching it off in the game, UpGun's own graphics options may need a restart before changes count.
+
+## Smooth graphics
+For an RTX 3050 and similar cards: the new sky, light, water and grass in their lightest form, with DLSS in a light version. On an RTX 5060 Ti at 1440p it cost about 7% of the FPS on the farm map (360 without, 334 with). It has not been tried on a real RTX 3050 yet. When there is a lot of room, it gets prettier by itself.
 
 ## Cinematic graphics
 ![Ultra on the left, Cinematic on the right](cinematic.jpg)
