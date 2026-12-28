@@ -2,9 +2,9 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-54 new abilities, **five new maps**, **six modes** like Chaos and Vampire, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, **six new maps**, **six modes** like Chaos and Vampire, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
-![Pirate ships, toy room, skyline and moon base](maps.png)
+![Pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -39,7 +39,7 @@ Since version 20 the launcher tells the owner of these mods how they run on your
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
 
 ## Bots
-Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the five new ones. Only the host needs them.
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the six new ones. Only the host needs them.
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
@@ -106,6 +106,7 @@ The host ticks them under **Mutators** in the lobby, as many at once as you like
 ## Maps
 The host picks them in the lobby under Arenas, at the end of the list. If someone doesn't have this version, you play the Airsoft map instead.
 - **747**: the cabin, the hold, the wings and the roof of a plane in the air. Don't fall off.
+- **Fun park** (new): an amusement park at dusk. A roller coaster runs around all of it: you can walk on the track, but watch out for the train. With a haunted house, bumper cars, a carousel, a drop tower and a big wheel.
 - **Pirate ships**: two ships side by side, with gun decks, crow's nests, planks and a rope bridge between the masts.
 - **Toy room**: you are as small as a toy. Climb the bookcase, the desk and the dollhouse, or run the race track along the wall.
 - **Skyline**: three skyscrapers at night, joined by bridges and a crane: an office, a building site and a hotel with a pool and a club.
