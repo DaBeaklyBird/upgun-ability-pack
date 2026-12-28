@@ -29,7 +29,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 - **Graphics**: all five looks with pictures, a line you can drag to compare, and your own FPS with each one after you played with it. Cinematic, DLSS, DLSS 5 and frame generation are here too. Big downloads continue where they stopped.
 - **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
 - **Stats**: how long you played, your FPS on every map, and what you use. **COPY STATS** lets you show it to somebody.
-- **Settings**: repair, reset your keys, or remove everything.
+- **Settings**: the announcer, repair, reset your keys, or remove everything.
 
 **Joining a friend**: your friend must be in a lobby. Press **JOIN**, and UpGun starts and brings you there. If it is already open, go to its main menu.
 
@@ -43,10 +43,17 @@ Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a 
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
-## Badges
+## Badges and daily challenges
 ![The Badges page of the launcher](badges.jpg)
 
-27 goals to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are. Your computer counts them by itself and sends them to nobody.
+32 badges to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are.
+
+**Three challenges every day**, an easy, a medium and a hard one, the same for all your friends. New ones come at midnight. The **F2** menu in the game and the **Stats** page show how far you are.
+
+Your computer counts all of it by itself and sends it to nobody.
+
+## Announcer
+FIRST BLOOD, DOUBLE KILL, UNSTOPPABLE: big letters and a sound when you get several kills quickly or in one life. Only you see and hear it. You can switch it off in the launcher's **Settings**.
 
 ## Steam Deck
 ![The launcher on the Steam Deck](deck.jpg)
