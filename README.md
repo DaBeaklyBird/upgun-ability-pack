@@ -43,6 +43,11 @@ Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a 
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
+## Badges
+![The Badges page of the launcher](badges.jpg)
+
+27 goals to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are. Your computer counts them by itself and sends them to nobody.
+
 ## Steam Deck
 ![The launcher on the Steam Deck](deck.jpg)
 
