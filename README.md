@@ -8,7 +8,7 @@ A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
-2. Open it and press **INSTALL** (or **Only the loader**, if you just want your own mods). Windows may say it doesn't know the app: click **More info**, then **Run anyway**.
+2. Open it and press **INSTALL** (if you just want your own mods: the arrow next to it, **Only the loader**). Windows may say it doesn't know the app: click **More info**, then **Run anyway**.
 3. From then on, start the game with the **UpGun Mods** icon on your desktop. It gets new versions by itself.
 
 **Still opening an old launcher from Downloads?** Press PLAY once. After that, the same file is the new launcher.
@@ -22,13 +22,14 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## The launcher
 ![The launcher](launcher.jpg)
 
-- **Play**: one slider for how it looks (Potato, Normal, Smooth, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
+- **PLAY** is at the bottom of every page, next to one slider for how the game looks (Potato, Normal, Smooth, Ultra, Cinematic). The arrow next to it lets you start with mods, with **Only graphics** (the normal UpGun, just prettier) or without mods.
+- **Home**: what is new, and your friends. If UpGun crashed, a report to copy is here.
 - **Mods**: your own mods next to the Ability Pack, each with its own switch.
 - **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Your friends list is not sent anywhere, and no password is needed.
-- **Graphics**: Cinematic, DLSS, DLSS 5 and frame generation, with a line you can drag to compare. Big downloads continue where they stopped.
+- **Graphics**: all five looks with pictures, a line you can drag to compare, and your own FPS with each one after you played with it. Cinematic, DLSS, DLSS 5 and frame generation are here too. Big downloads continue where they stopped.
 - **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
 - **Stats**: how long you played, your FPS on every map, and what you use. **COPY STATS** lets you show it to somebody.
-- **Settings** (the little wheel): repair, reset your keys, start without mods, or remove everything.
+- **Settings**: repair, reset your keys, or remove everything.
 
 **Joining a friend**: your friend must be in a lobby. Press **JOIN**, and UpGun starts and brings you there. If it is already open, go to its main menu.
 
@@ -72,7 +73,7 @@ Aim assist, the ability wheel and the stick mouse work with every controller on 
 
 *The three mods under "Your own mods" are only examples.*
 
-- **Add one**: drop a `.zip`, a `.pak` or a modpack on the launcher, or press **ADD A MOD**. Switch each one on or off, then press **PLAY WITH MODS**.
+- **Add one**: drop a `.zip`, a `.pak` or a modpack on the launcher, or press **ADD A MOD**. Switch each one on or off, then press **PLAY**.
 - **Modpacks**: **MAKE A MODPACK** puts every mod that is switched on into one `.upgunpack` file. Friends drop it on their launcher and have the same mods.
 - **Without the Ability Pack**: switch it off on the same page, and only your own mods start.
 - **Make one with AI**: press **NEW MOD**. You get a small mod that already works (F6 makes you jump) with a guide in its folder. Open that folder with Claude or Codex and say what you want. Or press **COPY GUIDE FOR AI** and paste it into any AI chat. The same text is in [GUIDE.md](GUIDE.md).
@@ -101,7 +102,7 @@ For weak PCs and built-in graphics. The lightest settings UpGun can do and light
 ## Ultra graphics
 ![Normal on the left, Ultra on the right](ultra.jpg)
 
-Real grass, sky, water, light and shadows on every map, day and night. Move the **Graphics** slider in the launcher, or press **F2** in the game. If you want nothing but the look, use **Only graphics, no mods**.
+Real grass, sky, water, light and shadows on every map, day and night. Move the **Graphics** slider in the launcher, or press **F2** in the game. If you want nothing but the look, use the arrow next to PLAY and choose **Only graphics**.
 - It only changes your own picture. Your friends don't need to use it.
 - It needs a good graphics card: an RTX 5060 Ti makes about 110 frames per second at 2560x1440, instead of about 330. If your game gets too slow, Ultra makes itself simpler.
 - After switching it off in the game, UpGun's own graphics options may need a restart before changes count.
