@@ -2,9 +2,9 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-54 new abilities, **seven new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, **eight new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
-![Runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
+![Winter village, runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -39,7 +39,7 @@ Since version 20 the launcher tells the owner of these mods how they run on your
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
 
 ## Bots
-Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the seven new ones. Only the host needs them.
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the eight new ones. Only the host needs them.
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
@@ -59,7 +59,7 @@ At the end of a match, next to the podium: who had the longest shot, the best st
 ## Badges and daily challenges
 ![The Badges page of the launcher](badges.jpg)
 
-40 badges to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are.
+42 badges to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are.
 
 **Three challenges every day**, an easy, a medium and a hard one, the same for all your friends. New ones come at midnight. The **F2** menu in the game and the **Stats** page show how far you are.
 
@@ -125,7 +125,8 @@ The host ticks them under **Mutators** in the lobby, as many at once as you like
 
 ## Maps
 The host picks them in the lobby under Arenas, at the end of the list. If someone doesn't have this version, you play the Airsoft map instead.
-- **Runaway trains** (new): two trains race side by side through the desert. Fight on the roofs and inside the wagons: a saloon, a dining car with a glass dome, containers and a hay wagon. You cross over on planks or on the arm of a crane, and falling off is deadly.
+- **Winter village** (new): a snowed-in village at night with a big tree, a church tower, a toy workshop, a frozen lake and an ice cave in the hill. Nine presents lie around: walk into one for health or a new ability for 30 seconds. Keep off the road when the snowplough comes.
+- **Runaway trains**: two trains race side by side through the desert. Fight on the roofs and inside the wagons: a saloon, a dining car with a glass dome, containers and a hay wagon. You cross over on planks or on the arm of a crane, and falling off is deadly.
 - **747**: the cabin, the hold, the wings and the roof of a plane in the air. Don't fall off.
 - **Fun park**: an amusement park at dusk. A roller coaster runs around all of it: you can walk on the track, but watch out for the train. With a haunted house, bumper cars, a carousel, a drop tower and a big wheel.
 - **Pirate ships**: two ships side by side, with gun decks, crow's nests, planks and a rope bridge between the masts.
