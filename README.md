@@ -15,20 +15,57 @@ A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack
 
 Starting UpGun from Steam gives you the normal game without mods, so use that for public matches.
 
+**On a Steam Deck?** It has its own launcher: see [Steam Deck](#steam-deck).
+
 **Launcher gone, or blocked by Windows Defender?** Since December 25, 2026 Defender guesses that the launcher of versions 4 to 6 is a virus ("Bearfoos.A!ml"). That is a false alarm. The new launcher that came with version 7 is not flagged: download it above and open it. It puts itself and the icon back, your mods and keys stay.
 
 ## The launcher
 ![The launcher](launcher.jpg)
 
-- **Play**: one slider for how it looks (Normal, Smooth, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
+- **Play**: one slider for how it looks (Potato, Normal, Smooth, Ultra, Cinematic) and a big button. "Only graphics, no mods" starts the normal UpGun, just prettier.
 - **Mods**: your own mods next to the Ability Pack, each with its own switch.
-- **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Nothing is sent anywhere, and no password is needed.
+- **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Your friends list is not sent anywhere, and no password is needed.
 - **Graphics**: Cinematic, DLSS, DLSS 5 and frame generation, with a line you can drag to compare. Big downloads continue where they stopped.
 - **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
-- **Stats**: how long you played, your FPS on every map, and what you use. It stays on your computer. **COPY STATS** lets you show it to somebody.
+- **Stats**: how long you played, your FPS on every map, and what you use. **COPY STATS** lets you show it to somebody.
 - **Settings** (the little wheel): repair, reset your keys, start without mods, or remove everything.
 
 **Joining a friend**: your friend must be in a lobby. Press **JOIN**, and UpGun starts and brings you there. If it is already open, go to its main menu.
+
+## What the launcher shares
+Since version 20 the launcher tells the owner of these mods how they run on your PC: its parts (graphics card, processor, memory, screen, Windows version), your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. It helps to make the mods run better on computers like yours. The owner can also add mods to your launcher (you are told when that happens), change graphics settings or change the version. While you play, the launcher stays on without a window for this and closes together with UpGun.
+
+**Switch it off** any time: **Settings**, "Let the mod owner see this PC".
+
+## Bots
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the five new ones. Only the host needs them. They don't use the new abilities, but the new abilities work on them.
+
+## Steam Deck
+![The launcher on the Steam Deck](deck.jpg)
+
+A launcher made for the Deck: big text, and everything works with the buttons, the touchscreen or the trackpads. It opens when you press **Play** on UpGun, also in Game Mode.
+
+1. Hold the power button and choose **Switch to Desktop**. Start UpGun once before, if you never have.
+2. Download [UpGun-Mods-Steam-Deck.desktop](../../releases/latest/download/UpGun-Mods-Steam-Deck.desktop) and open it with a double click. If the Deck asks, choose **Execute** or **Continue**.
+3. Press **GET THE MODS**, then **SET IT UP**. Steam closes for a moment and opens again.
+4. Go back to Game Mode and press **Play** on UpGun.
+
+If the double click only shows text, open **Konsole** and paste this:
+```
+curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/install.sh | bash
+```
+- **Aim assist**: Off, Light, Normal or Strong. The stick gets slower on an enemy, and the view goes along with them a little. Only in private lobbies.
+- **Ability wheel**: hold **D-pad up**, point with the right stick, let go. A short tap uses the same ability again. The mod's menu (F2) is in the wheel too.
+- **Menus**: the left stick moves the mouse and **A** clicks, also for picking cards. Text and ability bar are bigger.
+- **Potato graphics** are chosen at the start, for more pictures per second and a longer battery.
+- **Back buttons**: give them the keys Z, C, B and H in Steam's controller settings, and they use your first four abilities.
+- **The mods don't load?** In Steam: UpGun, Properties, Compatibility, and choose **Proton Experimental**.
+- **Remove**: in Desktop Mode open **UpGun Mods**, Settings, **Remove the mods**.
+
+It should work on other Linux computers too. **It has not been tried on a real Steam Deck yet.** The launcher was tested on Linux on a PC, the mods only on Windows. If something doesn't work, UpGun still starts: choose **Start UpGun without mods** in its Settings. This launcher sends nothing about your Deck to anyone. Smooth, Ultra and Cinematic are Windows only for now.
+
+## Controller
+Aim assist, the ability wheel and the stick mouse work with every controller on Windows too. Pick one up, and the **F2** menu shows the settings for it. Mouse and trackpad aiming get no help.
 
 ## Your own mods
 ![The Mods page](mods.jpg)
@@ -55,6 +92,11 @@ The host picks them in the lobby under Arenas, at the end of the list. If someon
 - **Toy room**: you are as small as a toy. Climb the bookcase, the desk and the dollhouse, or run the race track along the wall.
 - **Skyline**: three skyscrapers at night, joined by bridges and a crane: an office, a building site and a hotel with a pool and a club.
 - **Moon base**: low gravity, so you jump high and far. Domes, a rocket, a crashed UFO and caves under a deep crack.
+
+## Potato graphics
+For weak PCs and built-in graphics. The lightest settings UpGun can do and lighter ones it doesn't offer, and the picture gets less sharp step by step until the game runs well. Things people can hide in, like wheat and fog, stay.
+- Tested on an RTX 5060 Ti, on the map with the most lamps, at 5120x2880: 81 frames per second with UpGun's own lowest settings, 136 with Potato at the same sharpness, 273 at 70%. It has not been tried on a real weak PC yet.
+- The **Graphics** slider switches to it, all the way on the left. Your own settings come back when you leave it.
 
 ## Ultra graphics
 ![Normal on the left, Ultra on the right](ultra.jpg)
