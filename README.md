@@ -39,7 +39,9 @@ Since version 20 the launcher tells the owner of these mods how they run on your
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
 
 ## Bots
-Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the five new ones. Only the host needs them. They don't use the new abilities, but the new abilities work on them.
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the five new ones. Only the host needs them.
+
+Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
 ## Steam Deck
 ![The launcher on the Steam Deck](deck.jpg)
