@@ -2,7 +2,7 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-54 new abilities, **five new maps**, the "Swap picks" mutator and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, **five new maps**, **six modes** like Chaos and Vampire, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
 ![Pirate ships, toy room, skyline and moon base](maps.png)
 
@@ -84,7 +84,17 @@ Aim assist, the ability wheel and the stick mouse work with every controller on 
 - Everyone in the match needs the mod. Versions 18 and newer work together. The launcher gets the newest one every time you open it, so just start UpGun again if you played while an update came out. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - When you die, all your abilities are ready again.
-- Swap picks: the host ticks it under Mutators in the lobby. You choose the other player's skill and they choose yours.
+
+## Modes
+![Chaos, Turbo, Musical chairs, Size party and Vampire](modes.jpg)
+
+The host ticks them under **Mutators** in the lobby, as many at once as you like. They work in Deathmatch, Team Deathmatch and Gun Game, also with bots, and friends with version 18 or newer can join.
+- **Chaos**: everybody gets a random new ability every 20 seconds, and the old one goes away.
+- **Turbo**: the new abilities are ready again twice as fast.
+- **Musical chairs**: every 25 seconds all players change places. You are warned 3 seconds before.
+- **Size party**: every 15 seconds you become tiny, normal or huge. Huge players have 100 extra health.
+- **Vampire**: your health runs out slowly, down to 10. Every kill fills it up.
+- **Swap picks**: you choose the other player's skill and they choose yours (not in Gun Game, there is nothing to choose).
 
 ## Maps
 The host picks them in the lobby under Arenas, at the end of the list. If someone doesn't have this version, you play the Airsoft map instead.
