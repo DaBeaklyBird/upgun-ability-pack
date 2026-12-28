@@ -5,7 +5,7 @@ You are helping someone make their own mod for the game **UpGun** (Steam). It is
 ## The setup
 - UpGun is made with **Unreal Engine 4.26.2** (Windows, DirectX 11). Mods are written in **Lua 5.4** and run by **UE4SS v4** (an experimental build).
 - The mod you work on is in `UpGun\UpGun Mods\mods\MyMod1`. All mods of this person are in `UpGun\UpGun Mods\mods`. Only change files in the folder of this mod.
-- Testing: save the files, close UpGun, then press PLAY WITH MODS in the launcher. The launcher copies the mod into the game at every start. Mods do not reload while the game runs.
+- Testing: save the files, close UpGun, then press PLAY in the launcher. The launcher copies the mod into the game at every start. Mods do not reload while the game runs.
 - What the mod prints, and every error, is in `UpGun\UpGun\Binaries\Win64\ue4ss\UE4SS.log`. After a test, read the lines with the mod's name and lines with "Error".
 
 ## What a mod looks like
@@ -22,8 +22,9 @@ A mod can also be just a `.pak` made with Unreal Engine 4.26 (new models, sounds
 ```lua
 local function valid(o) return o and o:IsValid() end
 local function me()
-  local p = FindFirstOf("LocalPlayer")
-  local pc = valid(p) and p.PlayerController or nil
+  local engine = FindFirstOf("GameEngine")
+  local all = valid(engine) and valid(engine.GameInstance) and engine.GameInstance.LocalPlayers or {}
+  local pc = #all > 0 and valid(all[1]) and all[1].PlayerController or nil      -- the first one is you; with the Bots mod there are more
   return valid(pc) and pc or nil
 end
 LoopInGameThreadAfterFrames(1, function()      -- every frame
