@@ -36,7 +36,13 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 ## What the launcher shares
 Since version 20 the launcher tells the owner of these mods how they run on your PC: its parts (graphics card, processor, memory, screen, Windows version), your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. It helps to make the mods run better on computers like yours. The owner can also add mods to your launcher (you are told when that happens), change graphics settings or change the version. While you play, the launcher stays on without a window for this and closes together with UpGun.
 
+Two things are only sent when you press the button yourself: a request, and a mod you share (its file, name, description and author).
+
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
+
+## Requests and shared mods
+- **Request an update** (on the **What's new** page): say what should come next. The mod owner reads every request and can answer it there. Others only see a request when the owner opens it for everybody, and then they can vote for it.
+- **SHARE** (on the **Mods** page, for mods you made yourself): sends your mod to the owner, who looks at it before anybody else can get it. You can take it back any time.
 
 ## Bots
 Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the eight new ones. Only the host needs them.
