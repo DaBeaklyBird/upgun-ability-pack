@@ -2,7 +2,7 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-54 new abilities, **seven new maps**, **six modes** like Chaos and Vampire, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+54 new abilities, **seven new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
 ![Runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
 
@@ -39,14 +39,27 @@ Since version 20 the launcher tells the owner of these mods how they run on your
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
 
 ## Bots
-Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal or Hard. They walk, jump, aim, reload, pick cards and play on every map, also the seven new ones. Only the host needs them.
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the seven new ones. Only the host needs them.
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
+
+## Boss fight
+![The boss and his helpers](boss.jpg)
+
+Everybody together against one big robot. Click the level next to **Bots** until it says **Boss**: the lobby switches to Team Deathmatch, all people play in the red team and all bots in the blue one.
+- The boss is a head taller than you and has 250 health plus 250 for every player. You see how much is left at the top of the screen.
+- He has only one life. Bring him down and his helpers give up, and you win the round. But if all of you run out of lives, he wins.
+- He comes back every round, with more health and one more ability.
+- Push him off the map and he climbs back up, but it costs him a tenth of his health.
+- Everyone needs the Ability Pack, version 18 or newer. The bar at the top is there from version 29 on.
+
+## Awards
+At the end of a match, next to the podium: who had the longest shot, the best streak, who lived longest, who got back at their killer, and who fell off the map most.
 
 ## Badges and daily challenges
 ![The Badges page of the launcher](badges.jpg)
 
-36 badges to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are.
+40 badges to collect, from your first kill to winning against three Hard bots or using every new ability once. The game tells you when you get one, and the **Stats** page shows what you have and how close the next ones are.
 
 **Three challenges every day**, an easy, a medium and a hard one, the same for all your friends. New ones come at midnight. The **F2** menu in the game and the **Stats** page show how far you are.
 
