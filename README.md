@@ -77,26 +77,28 @@ FIRST BLOOD, DOUBLE KILL, UNSTOPPABLE: big letters and a sound when you get seve
 ## Steam Deck
 ![The launcher on the Steam Deck](deck.jpg)
 
-A launcher made for the Deck: big text, and everything works with the buttons, the touchscreen or the trackpads. It opens when you press **Play** on UpGun, also in Game Mode.
+A launcher made for the Deck: big text, and everything works with the buttons, the touchscreen or the trackpads. **UpGun Mods** is its own app in your Steam library, also in Game Mode. UpGun itself stays without mods.
 
 1. Hold the power button and choose **Switch to Desktop**. Start UpGun once before, if you never have.
-2. Download [UpGun-Mods-Steam-Deck.desktop](../../releases/latest/download/UpGun-Mods-Steam-Deck.desktop) and open it with a double click. If the Deck asks, choose **Execute** or **Continue**.
-3. Press **GET THE MODS**, then **SET IT UP**. Steam closes for a moment and opens again.
-4. Go back to Game Mode and press **Play** on UpGun.
+2. Download [UpGun-Mods-Steam-Deck.desktop](../../releases/latest/download/UpGun-Mods-Steam-Deck.desktop) then open the **Downloads** folder in the file manager (not in the browser) and double-click it. Choose **Launch**.
+3. Press **GET THE MODS**, then **ADD TO STEAM**. Steam closes for a moment and opens again.
+4. Go back to Game Mode and open **UpGun Mods** in your library, under Non-Steam. You don't need Desktop Mode again: updates come by themselves.
+
+Had it before version 31? Press **Play** on UpGun, let it update, and press **ADD TO STEAM**. You can stay in Game Mode.
 
 If the double click only shows text, open **Konsole** and paste this:
 ```
 curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/install.sh | bash
 ```
-- **Aim assist**: Off, Light, Normal or Strong. The stick gets slower on an enemy, and the view goes along with them a little. Only in private lobbies.
-- **Ability wheel**: hold **D-pad up**, point with the right stick, let go. A short tap uses the same ability again. The mod's menu (F2) is in the wheel too.
+- **Aim assist**: Off, Light, Normal, Strong or **Lock on** (normal on the Steam Deck). Bullets need time in UpGun, so it aims where they will meet a running enemy, as far as your bullets fly, and it knows when a card makes them faster. A small dot shows that place (**Aim dot** switches it off). Lock on goes to an enemy near your crosshair and stays there; push the stick hard to let go. Only in private lobbies.
+- **Ability wheel**, like in GTA: hold **L1** (LB), point with the right stick, let go. A short tap uses the same ability again. The mod's menu (F2) is in the wheel too. **R1** (RB) throws a grenade, and UpGun's second fire is on **D-pad up**. Without mods and in public matches, UpGun's own buttons are back.
 - **Menus**: the left stick moves the mouse and **A** clicks, also for picking cards. Text and ability bar are bigger.
 - **Potato graphics** are chosen at the start, for more pictures per second and a longer battery.
 - **Back buttons**: give them the keys Z, C, B and H in Steam's controller settings, and they use your first four abilities.
 - **The mods don't load?** In Steam: UpGun, Properties, Compatibility, and choose **Proton Experimental**.
 - **Remove**: in Desktop Mode open **UpGun Mods**, Settings, **Remove the mods**.
 
-It should work on other Linux computers too. **It has not been tried on a real Steam Deck yet.** The launcher was tested on Linux on a PC, the mods only on Windows. If something doesn't work, UpGun still starts: choose **Start UpGun without mods** in its Settings. This launcher sends nothing about your Deck to anyone. Smooth, Ultra and Cinematic are Windows only for now.
+It should work on other Linux computers too. **So far, only installing it was tried on a real Steam Deck.** The rest of the launcher was tested on Linux on a PC, the mods only on Windows. If something doesn't work, UpGun still starts: choose **Start UpGun without mods** in its Settings. This launcher sends nothing about your Deck to anyone. Smooth, Ultra and Cinematic are Windows only for now.
 
 ## Controller
 Aim assist, the ability wheel and the stick mouse work with every controller on Windows too. Pick one up, and the **F2** menu shows the settings for it. Mouse and trackpad aiming get no help.
@@ -117,6 +119,10 @@ Aim assist, the ability wheel and the stick mouse work with every controller on 
 - Everyone in the match needs the mod. Versions 18 and newer work together. The launcher gets the newest one every time you open it, so just start UpGun again if you played while an update came out. If someone doesn't have it, you only get normal cards.
 - Every ability you pick gets its own key by itself, shown at the bottom of the screen. Press **F2** to change them: click an ability, then press any key or mouse button. Your choices are remembered.
 - When you die, all your abilities are ready again.
+
+## Emotes
+
+Hold **X** (**D-pad left** on a controller), point at one and let go: Dance, Headspin, Backflip, Proud, Shrug, Stretch, Nap, Power off, or say GG, Nice shot, Help or Sorry. Everybody with version 31 or later sees it, and you see yourself from outside. Moving, shooting or getting hit ends it. A short press still looks at your weapon, as always. The host needs version 31 too.
 
 ## Modes
 ![Chaos, Turbo, Musical chairs, Size party and Vampire](modes.jpg)
