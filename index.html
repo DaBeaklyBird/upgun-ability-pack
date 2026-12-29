@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>UpGun Mods: download</title>
+<meta name="theme-color" content="#1b1814">
+<link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:Noto;font-weight:400;src:url(fonts/regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Noto;font-weight:600;src:url(fonts/semibold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Noto;font-weight:900;src:url(fonts/black.woff2) format("woff2");font-display:swap}
+:root{--ink:#1b1814;--side:#12100d;--tile:#29241f;--line:#423b33;--red:#ff5a5a;--pale:#f3ede2;--dim:#b3a998;--gold:#f5c45e;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--pale);font:400 17px/1.6 Noto,"Segoe UI",sans-serif}
+main,footer{max-width:720px;margin:0 auto;padding:0 clamp(18px,5vw,32px)}
+main{padding-top:clamp(36px,8vw,84px)}
+h1,h2,h3,p,ol{margin:0;padding:0}
+ol{list-style:none}
+h1{display:flex;align-items:center;gap:18px;font-weight:900;font-size:clamp(34px,8vw,56px);line-height:1.05;letter-spacing:-.015em;text-transform:uppercase}
+h1 img{width:1.25em;height:1.25em;border-radius:.24em;flex:none}
+h1 b{color:var(--red)}
+h2{font-weight:600;font-size:20px;line-height:1.35}
+h3{font-weight:600;font-size:18px;line-height:1.35}
+p{text-wrap:pretty}
+a{color:var(--pale);text-underline-offset:3px}
+a:hover{color:var(--red)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.intro{color:var(--dim);margin-top:18px}
+.pick{display:grid;grid-template-columns:1fr 1fr;margin-top:36px;border:1px solid var(--line);border-radius:12px;padding:5px;gap:5px}
+.pick button{border-radius:8px;padding:10px;font-weight:600;color:var(--dim)}
+.pick button:hover{color:var(--pale)}
+.pick [aria-pressed=true]{background:var(--tile);color:var(--pale)}
+.go{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;background:var(--red);color:var(--side);font-weight:900;font-size:20px;line-height:1.3;padding:20px 24px;border-radius:12px;text-decoration:none;text-align:center;width:100%}
+.go:hover{background:#ff7a74;color:var(--side)}
+.go svg{width:21px;height:21px;flex:none}
+.fine{color:var(--dim);font-size:15px;margin-top:12px;min-height:1.6em}
+.steps{counter-reset:s;margin-top:34px}
+.steps li{counter-increment:s;position:relative;padding:0 0 24px 60px;min-height:62px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:10px;background:var(--tile);color:var(--red);font-weight:900;font-size:20px;display:grid;place-items:center}
+.steps p{color:var(--dim)}
+.steps b,.box b{color:var(--pale);font-weight:600}
+pre{margin:10px 0 0;background:var(--side);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:14px/1.5 Consolas,"DejaVu Sans Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.link{font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+.link:hover{color:var(--red)}
+.box{border-top:1px solid var(--line);padding:26px 0}
+.box p{color:var(--dim);margin-top:8px}
+footer{color:var(--dim);font-size:14.5px;padding-top:22px;padding-bottom:48px}
+footer::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:22px}
+</style>
+</head>
+<body>
+<main>
+ <h1><img src="logo.png" alt="" width="70" height="70"><span>UpGun <b>Mods</b></span></h1>
+ <p class="intro">A free fan mod for private matches with friends. You need UpGun on Steam, and everyone in the match needs the mod.</p>
+
+ <div class="pick" role="group" aria-label="Your device"><button aria-pressed="true" data-os="win">Windows</button><button aria-pressed="false" data-os="deck">Steam Deck</button></div>
+ <a class="go" id="go" href="https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/UpGunMods.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Download for Windows</span></a>
+ <p class="fine" id="fine"></p>
+
+ <ol class="steps" id="win">
+  <li><h3>Open the file</h3><p>Windows may say it doesn't know the app, because it isn't signed. If you want to go on, click <b>More info</b>, then <b>Run anyway</b>.</p></li>
+  <li><h3>Press INSTALL</h3><p>It finds UpGun by itself and gets the mods, about 18 MB.</p></li>
+  <li><h3>Press PLAY</h3><p>From then on, start the game with the UpGun Mods icon on your desktop. It updates itself. Starting UpGun from Steam still gives you the normal game.</p></li>
+ </ol>
+ <ol class="steps" id="deck" hidden>
+  <li><h3>Go to Desktop Mode</h3><p>Hold the power button and choose <b>Switch to Desktop</b>. If you have never started UpGun, start it once before.</p></li>
+  <li><h3>Download the file and double-click it</h3><p>If the Deck asks, choose <b>Execute</b> or <b>Continue</b>. If you only see text, open <b>Konsole</b> and paste this:</p><pre id="cmd">curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/install.sh | bash</pre><button class="link" id="copy">Copy the command</button></li>
+  <li><h3>Press GET THE MODS, then SET IT UP</h3><p>Steam closes for a moment and opens again.</p></li>
+  <li><h3>Go back to Game Mode and play</h3><p>Press Play on UpGun, and the mod launcher opens first. Not tried on a real Steam Deck yet: if something goes wrong, you can still start UpGun without mods in its Settings.</p></li>
+ </ol>
+
+ <div class="box" id="shares"><h2>What the Windows launcher shares</h2>
+  <p>It tells the owner of these mods how they run on your PC: its parts, Windows version, your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. The owner can also add mods to your launcher, change its graphics settings or change the version.</p>
+  <p>To switch this off, open <b>Settings</b> in the launcher and turn off "Let the mod owner see this PC".</p></div>
+ <div class="box"><h2>Remove it</h2><p>Open UpGun Mods, go to <b>Settings</b> and choose <b>Remove the mods</b>.</p></div>
+</main>
+<footer><p>Unofficial fan mod, not made by the UpGun developers. <a href="https://github.com/DaBeaklyBird/upgun-ability-pack#readme">Everything about the mods</a></p></footer>
+<script>
+const $ = s => document.querySelector(s), os = [...document.querySelectorAll("[data-os]")], ua = navigator.userAgent;
+const phone = /Android|iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+const LINKS = { win: ["https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/UpGunMods.exe", "Download for Windows"], deck: ["https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/UpGun-Mods-Steam-Deck.desktop", "Download for Steam Deck"] };
+let now = "win", version = "", size = "";
+function show(n) {
+  now = n; os.forEach(b => b.setAttribute("aria-pressed", b.dataset.os === n));
+  $("#win").hidden = $("#shares").hidden = n !== "win"; $("#deck").hidden = n !== "deck";
+  $("#go").href = LINKS[n][0]; $("#go span").textContent = LINKS[n][1];
+  $("#fine").textContent = (phone ? "Open this page on your PC or Steam Deck to install it. " : "") + (version ? "Version " + version + (n === "win" && size ? ", " + size : "") : "");
+}
+os.forEach(b => b.onclick = () => show(b.dataset.os));
+show(/Linux/.test(ua) && !phone ? "deck" : "win");
+$("#copy").onclick = async e => { const b = e.target, t = $("#cmd").textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy the command", 2500); } catch { getSelection().selectAllChildren($("#cmd")); b.textContent = "Selected, now press Ctrl+C"; } };
+// the newest version, straight from GitHub; without an answer the page simply doesn't name it
+fetch("https://api.github.com/repos/DaBeaklyBird/upgun-ability-pack/releases/latest").then(r => r.ok ? r.json() : Promise.reject()).then(r => {
+  const exe = r.assets.find(a => a.name === "UpGunMods.exe"); version = r.tag_name.replace(/\D/g, ""); size = exe ? (exe.size / 1e6).toFixed(1) + " MB" : ""; show(now);
+}).catch(() => {});
+</script>
+</body>
+</html>
