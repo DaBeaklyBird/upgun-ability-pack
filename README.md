@@ -48,7 +48,7 @@ On a Steam Deck the launcher shares the same things (its model instead of the gr
 - **SHARE** (on the **Mods** page, for mods you made yourself): sends your mod to the owner, who looks at it before anybody else can get it. You can take it back any time.
 
 ## Bots
-Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the eight new ones. Only the host needs them.
+Not enough friends online? Switch on **Bots** on the **Mods** page. Then open a private lobby and click **+** under the list of players: up to 7 computer players, Easy, Normal, Hard or as a **Boss fight**. They walk, jump, aim, reload, pick cards and play on every map, also the nine new ones. Only the host needs them.
 
 Bots also use the new abilities: they get the same cards as you, save Patch Up for when they are hurt and call an Airstrike when you are far away. **Hard** bots use them often, **Easy** ones rarely. They leave out what hits the whole match or turns your view, like Sandevistan and Blackout. But Blackout works on them: for 4 seconds they see nobody.
 
