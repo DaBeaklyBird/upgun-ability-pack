@@ -2,9 +2,9 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-55 new abilities, **eight new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+55 new abilities, **nine new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
-![Winter village, runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
+![Runaway goat, winter village, runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
 
 ## Install
 1. Download [UpGunMods.exe](../../releases/latest/download/UpGunMods.exe).
@@ -144,7 +144,8 @@ The host ticks them under **Mutators** in the lobby, as many at once as you like
 
 ## Maps
 The host picks them in the lobby under Arenas, at the end of the list. If someone doesn't have this version, you play the Airsoft map instead.
-- **Winter village** (new): a snowed-in village at night with a big tree, a church tower, a toy workshop, a frozen lake and an ice cave in the hill. Nine presents lie around: walk into one for health or a new ability for 30 seconds. Keep off the road when the snowplough comes.
+- **Runaway goat** (new): a camp on the back of a giant goat that runs away from an evil pig. Fight in the saddle house, in the baskets on both sides, on the rope bridges and up between the horns. When the pig squeals, get away from the rear: it bites. Falling off is deadly.
+- **Winter village**: a snowed-in village at night with a big tree, a church tower, a toy workshop, a frozen lake and an ice cave in the hill. Nine presents lie around: walk into one for health or a new ability for 30 seconds. Keep off the road when the snowplough comes.
 - **Runaway trains**: two trains race side by side through the desert. Fight on the roofs and inside the wagons: a saloon, a dining car with a glass dome, containers and a hay wagon. You cross over on planks or on the arm of a crane, and falling off is deadly.
 - **747**: the cabin, the hold, the wings and the roof of a plane in the air. Don't fall off.
 - **Fun park**: an amusement park at dusk. A roller coaster runs around all of it: you can walk on the track, but watch out for the train. With a haunted house, bumper cars, a carousel, a drop tower and a big wheel.
