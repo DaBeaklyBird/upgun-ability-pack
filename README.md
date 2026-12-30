@@ -2,7 +2,7 @@
 
 A **mod loader** for UpGun, with the **Ability Pack** as the recommended modpack.
 
-54 new abilities, **eight new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
+55 new abilities, **eight new maps**, **six modes** like Chaos and Vampire, a **Boss fight** against the bots, and **Ultra graphics** for **private** UpGun matches with friends. The new abilities show up as cards in the normal "Choose a skill" screen.
 
 ![Winter village, runaway trains, pirate ships, fun park, toy room, skyline, moon base and 747](maps.png)
 
@@ -27,7 +27,7 @@ Starting UpGun from Steam gives you the normal game without mods, so use that fo
 - **Mods**: your own mods next to the Ability Pack, each with its own switch.
 - **Friends**: your Steam friends, who is in UpGun, and a **JOIN** button. You can also type a lobby code. It only reads your friends list from the Steam that runs on your PC. Your friends list is not sent anywhere, and no password is needed.
 - **Graphics**: all five looks with pictures, a line you can drag to compare, and your own FPS with each one after you played with it. Cinematic, DLSS, DLSS 5 and frame generation are here too. Big downloads continue where they stopped.
-- **Maps** and **Abilities**: pictures of everything, and a key for each of the 54 abilities.
+- **Maps** and **Abilities**: pictures of everything, and a key for each of the 55 abilities.
 - **Stats**: how long you played, your FPS on every map, and what you use. **COPY STATS** lets you show it to somebody.
 - **Settings**: the announcer, repair, reset your keys, or remove everything.
 
@@ -122,7 +122,13 @@ Aim assist, the ability wheel and the stick mouse work with every controller on 
 
 ## Emotes
 
-Hold **X** (**D-pad left** on a controller), point at one and let go: Dance, Headspin, Backflip, Proud, Shrug, Stretch, Nap, Power off, or say GG, Nice shot, Help or Sorry. Everybody with version 31 or later sees it, and you see yourself from outside. Moving, shooting or getting hit ends it. A short press still looks at your weapon, as always. The host needs version 31 too.
+Hold **X** (**D-pad left** on a controller), point at one and let go. The **mouse wheel** (**LB** and **RB**) turns the page.
+
+- **13 dances**, each with its own song: Groove, Floss, Disco, Robot, Shuffle, Arm wave, Twist, Air guitar, Squat kicks, Chicken, Victory, Zombie and Headspin. They go on until you move. Do the same dance next to a friend and you dance in time with each other.
+- **Moves**: Backflip, Push-ups, Clap, Hello, Salute, Laugh, Shrug, Proud, Stretch, Nap, Power off.
+- **Words**: GG, Nice shot, Help, Sorry.
+
+Everybody in the match sees and hears it, and you see yourself from outside. Moving, shooting or getting hit ends it. **F2** has a volume for the songs. All songs were made for this mod. The host needs the newest version too; friends with an older one see only some of the moves.
 
 ## Modes
 ![Chaos, Turbo, Musical chairs, Size party and Vampire](modes.jpg)
