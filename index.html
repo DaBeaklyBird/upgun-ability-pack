@@ -65,19 +65,21 @@ footer::before{content:"";display:block;border-top:1px solid var(--line);margin-
 
  <ol class="steps" id="win">
   <li><h3>Open the file</h3><p>Windows may say it doesn't know the app, because it isn't signed. If you want to go on, click <b>More info</b>, then <b>Run anyway</b>.</p></li>
-  <li><h3>Press INSTALL</h3><p>It finds UpGun by itself and gets the mods, about 18 MB.</p></li>
+  <li><h3>Press INSTALL</h3><p>It finds UpGun by itself and gets the mods, about 22 MB.</p></li>
   <li><h3>Press PLAY</h3><p>From then on, start the game with the UpGun Mods icon on your desktop. It updates itself. Starting UpGun from Steam still gives you the normal game.</p></li>
  </ol>
  <ol class="steps" id="deck" hidden>
   <li><h3>Go to Desktop Mode</h3><p>Hold the power button and choose <b>Switch to Desktop</b>. If you have never started UpGun, start it once before.</p></li>
-  <li><h3>Download the file and double-click it</h3><p>If the Deck asks, choose <b>Execute</b> or <b>Continue</b>. If you only see text, open <b>Konsole</b> and paste this:</p><pre id="cmd">curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/install.sh | bash</pre><button class="link" id="copy">Copy the command</button></li>
-  <li><h3>Press GET THE MODS, then SET IT UP</h3><p>Steam closes for a moment and opens again.</p></li>
-  <li><h3>Go back to Game Mode and play</h3><p>Press Play on UpGun, and the mod launcher opens first. Not tried on a real Steam Deck yet: if something goes wrong, you can still start UpGun without mods in its Settings.</p></li>
+  <li><h3>Download the file and double-click it</h3><p>Open the <b>Downloads</b> folder in the file manager, not in the browser. When the Deck asks, choose <b>Launch</b>. If you only see text, open <b>Konsole</b> and paste this:</p><pre id="cmd">curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/download/install.sh | bash</pre><button class="link" id="copy">Copy the command</button></li>
+  <li><h3>Press GET THE MODS, then ADD TO STEAM</h3><p>Steam closes for a moment and opens again.</p></li>
+  <li><h3>Go back to Game Mode and play</h3><p>Open <b>UpGun Mods</b> in your library, under Non-Steam. UpGun itself stays the normal game, and updates come by themselves. So far, only installing it was tried on a real Steam Deck.</p></li>
  </ol>
 
- <div class="box" id="shares"><h2>What the Windows launcher shares</h2>
-  <p>It tells the owner of these mods how they run on your PC: its parts, Windows version, your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. The owner can also add mods to your launcher, change its graphics settings or change the version.</p>
+ <div class="box" id="shares"><h2>What the launcher shares</h2>
+  <div id="swin"><p>It tells the owner of these mods how they run on your PC: its parts, Windows version, your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. The owner can also add mods to your launcher, change its graphics settings or change the version.</p>
   <p>To switch this off, open <b>Settings</b> in the launcher and turn off "Let the mod owner see this PC".</p></div>
+  <div id="sdeck" hidden><p>It tells the owner of these mods how they run on your Deck: its model, processor, memory, screen and system version, your mods and graphics settings, play time, FPS and used abilities. No names and none of your files. It tells you this once before it sends anything, and the owner can't change anything on your Deck.</p>
+  <p>To switch this off, open <b>Settings</b> in the launcher and turn off "Let the mod owner see this computer".</p></div></div>
  <div class="box"><h2>Remove it</h2><p>Open UpGun Mods, go to <b>Settings</b> and choose <b>Remove the mods</b>.</p></div>
 </main>
 <footer><p>Unofficial fan mod, not made by the UpGun developers. <a href="https://github.com/DaBeaklyBird/upgun-ability-pack#readme">Everything about the mods</a></p></footer>
@@ -88,7 +90,7 @@ const LINKS = { win: ["https://github.com/DaBeaklyBird/upgun-ability-pack/releas
 let now = "win", version = "", size = "";
 function show(n) {
   now = n; os.forEach(b => b.setAttribute("aria-pressed", b.dataset.os === n));
-  $("#win").hidden = $("#shares").hidden = n !== "win"; $("#deck").hidden = n !== "deck";
+  $("#win").hidden = $("#swin").hidden = n !== "win"; $("#deck").hidden = $("#sdeck").hidden = n !== "deck";
   $("#go").href = LINKS[n][0]; $("#go span").textContent = LINKS[n][1];
   $("#fine").textContent = (phone ? "Open this page on your PC or Steam Deck to install it. " : "") + (version ? "Version " + version + (n === "win" && size ? ", " + size : "") : "");
 }
