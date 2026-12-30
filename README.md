@@ -41,6 +41,7 @@ Two things are only sent when you press the button yourself: a request, and a mo
 **Switch it off** any time: **Settings**, "Let the mod owner see this PC".
 
 ## Requests and shared mods
+- **Hear about new versions** (Windows): the launcher asks once whether it may wait next to the clock and start with Windows. Then you get a small notification when a new version is out, never while you play. It looks every half hour and does nothing else. The switch is in **Settings**.
 - **Request an update** (on the **What's new** page): say what should come next. The mod owner reads every request and can answer it there. Others only see a request when the owner opens it for everybody, and then they can vote for it.
 - **SHARE** (on the **Mods** page, for mods you made yourself): sends your mod to the owner, who looks at it before anybody else can get it. You can take it back any time.
 
