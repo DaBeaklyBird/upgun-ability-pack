@@ -38,7 +38,9 @@ Since version 20 the launcher tells the owner of these mods how they run on your
 
 Two things are only sent when you press the button yourself: a request, and a mod you share (its file, name, description and author).
 
-**Switch it off** any time: **Settings**, "Let the mod owner see this PC".
+On a Steam Deck the launcher shares the same things (its model instead of the graphics card) since version 37, after it has told you once. The owner can't change anything there.
+
+**Switch it off** any time: **Settings**, "Let the mod owner see this PC" (on a Deck: "this computer").
 
 ## Requests and shared mods
 - **Hear about new versions** (Windows): the launcher asks once whether it may wait next to the clock and start with Windows. Then you get a small notification when a new version is out, never while you play. It looks every half hour and does nothing else. The switch is in **Settings**.
@@ -99,7 +101,7 @@ curl -fsSL https://github.com/DaBeaklyBird/upgun-ability-pack/releases/latest/do
 - **The mods don't load?** In Steam: UpGun, Properties, Compatibility, and choose **Proton Experimental**.
 - **Remove**: in Desktop Mode open **UpGun Mods**, Settings, **Remove the mods**.
 
-It should work on other Linux computers too. **So far, only installing it was tried on a real Steam Deck.** The rest of the launcher was tested on Linux on a PC, the mods only on Windows. If something doesn't work, UpGun still starts: choose **Start UpGun without mods** in its Settings. This launcher sends nothing about your Deck to anyone. Smooth, Ultra and Cinematic are Windows only for now.
+It should work on other Linux computers too. **So far, only installing it was tried on a real Steam Deck.** The rest of the launcher was tested on Linux on a PC, the mods only on Windows. If something doesn't work, UpGun still starts: choose **Start UpGun without mods** in its Settings. Like on a PC, it tells the owner of the mods how they run on your Deck: see [What the launcher shares](#what-the-launcher-shares). Smooth, Ultra and Cinematic are Windows only for now.
 
 ## Controller
 Aim assist, the ability wheel and the stick mouse work with every controller on Windows too. Pick one up, and the **F2** menu shows the settings for it. Mouse and trackpad aiming get no help.
