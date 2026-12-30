@@ -149,7 +149,7 @@ The host picks them in the lobby under Arenas, at the end of the list. If someon
 - **Runaway goat** (new): a camp on the back of a giant goat that runs away from an evil pig. Fight in the saddle house, in the baskets on both sides, on the rope bridges and up between the horns. When the pig squeals, get away from the rear: it bites. Falling off is deadly.
 - **Winter village**: a snowed-in village at night with a big tree, a church tower, a toy workshop, a frozen lake and an ice cave in the hill. Nine presents lie around: walk into one for health or a new ability for 30 seconds. Keep off the road when the snowplough comes.
 - **Runaway trains**: two trains race side by side through the desert. Fight on the roofs and inside the wagons: a saloon, a dining car with a glass dome, containers and a hay wagon. You cross over on planks or on the arm of a crane, and falling off is deadly.
-- **747**: a whole jumbo jet in the air, rebuilt from nose to tail: cockpit, first class, sky bar, casino, galleys, the hold with a sports car, a terrace on the roof and an engine on fire. Don't fall off.
+- **747**: a whole jumbo jet in the air, rebuilt from nose to tail: cockpit, first class, sky bar, casino, galleys, the hold with a sports car, and both wings. Don't fall off.
 - **Fun park**: an amusement park at dusk. A roller coaster runs around all of it: you can walk on the track, but watch out for the train. With a haunted house, bumper cars, a carousel, a drop tower and a big wheel.
 - **Pirate ships**: two ships side by side, with gun decks, crow's nests, planks and a rope bridge between the masts.
 - **Toy room**: you are as small as a toy. Climb the bookcase, the desk and the dollhouse, or run the race track along the wall.
